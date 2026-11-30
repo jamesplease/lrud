@@ -98,7 +98,7 @@ export function FocusNode(
     ...otherProps
   }: FocusNodeProps,
   ref: ReactNodeRef
-) {
+): React.ReactElement {
   const elRef = useRef(null);
 
   // We store the callbacks in a ref so that we can pass a wrapper function into the underlying

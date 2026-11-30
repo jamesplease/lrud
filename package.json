@@ -44,16 +44,22 @@
   },
   "homepage": "https://github.com/jamesplease/lrud#readme",
   "peerDependencies": {
-    "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0"
+  },
+  "overrides": {
+    "@rollup/pluginutils": {
+      "picomatch": "2.3.1"
+    }
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "5.14.1",
-    "@testing-library/react": "11.2.7",
-    "@types/react": "^17.0.11",
-    "@types/react-dom": "^17.0.8",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.3",
+    "@types/jest": "29.5.14",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
     "prettier": "^2.0.5",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "size-limit": "^5.0.1",
     "tsdx": "^0.14.1",
     "tslib": "^2.3.0",

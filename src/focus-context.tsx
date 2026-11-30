@@ -6,7 +6,7 @@ import { warning } from './utils/warning';
 
 const FocusContext = React.createContext<null | ProviderValue>(null);
 
-function FocusRoot({
+export function FocusRoot({
   orientation,
   wrapping,
   children,
@@ -16,7 +16,7 @@ function FocusRoot({
   orientation?: Orientation;
   wrapping?: boolean;
   pointerEvents?: boolean;
-}) {
+}): React.ReactElement {
   const rootElRef = useRef(null);
   const [providerValue] = useState<ProviderValue>(() => {
     if (process.env.NODE_ENV !== 'production') {
