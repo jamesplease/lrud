@@ -65,7 +65,5 @@ lib
 es
 types
 
-package-lock.json
-package-lock.json.*
 yarn.lock
 .yalc
