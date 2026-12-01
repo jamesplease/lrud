@@ -15,14 +15,18 @@
     "size": "size-limit",
     "analyze": "size-limit --why",
     "prettier": "prettier --config ./.prettierrc --write **/*.{js,css}",
-    "publish-beta": "npm publish --tag=beta"
+    "publish-beta": "npm publish --tag=beta",
+    "typecheck": "tsc --noEmit"
   },
   "publishConfig": {
     "access": "public"
   },
   "files": [
     "dist",
-    "src"
+    "src",
+    "!src/**/*.test.ts",
+    "!src/**/*.test.tsx",
+    "!src/tests"
   ],
   "repository": {
     "type": "git",
@@ -52,6 +56,7 @@
     }
   },
   "devDependencies": {
+    "@size-limit/preset-small-lib": "14.3.0",
     "@testing-library/jest-dom": "6.9.1",
     "@testing-library/react": "16.3.3",
     "@types/jest": "29.5.14",
@@ -60,9 +65,21 @@
     "prettier": "^2.0.5",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "size-limit": "^5.0.1",
+    "size-limit": "14.3.0",
     "tsdx": "^0.14.1",
     "tslib": "^2.3.0",
-    "typescript": "^4.3.4"
-  }
+    "typescript": "5.9.3"
+  },
+  "size-limit": [
+    {
+      "name": "ESM",
+      "path": "dist/lrud.esm.js",
+      "limit": "8.5 kB"
+    },
+    {
+      "name": "CJS (production)",
+      "path": "dist/lrud.cjs.production.min.js",
+      "limit": "8.5 kB"
+    }
+  ]
 }
