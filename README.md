@@ -30,7 +30,7 @@ yarn add @please/lrud
 
 This library has the following peer dependencies:
 
-- [`react@^16.8.0 || react@^17.0.0`](https://www.npmjs.com/package/react)
+- [`react@^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0`](https://www.npmjs.com/package/react)
 
 ## Table of Contents
 

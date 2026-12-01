@@ -1,5 +1,9 @@
 # Changelog
 
+### Unreleased
+
+- React 19 is now accepted as a peer dependency.
+
 ### v1.0.0 (2024/9/12)
 
 - Resolves a bug where multiple nodes could receive the focus class.

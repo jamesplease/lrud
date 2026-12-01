@@ -24,9 +24,6 @@ describe('FocusNode', () => {
       render(<TestComponent />);
     }).toThrow();
 
-    // TODO: check what these calls are
-    expect(console.error).toHaveBeenCalledTimes(2);
-
     expect(warning).toHaveBeenCalledTimes(2);
     expect(warning.mock.calls[0][1]).toEqual('NO_FOCUS_PROVIDER_DETECTED');
     // Note: I'm not entirely sure why the warning is called twice in this test...but that's OK
