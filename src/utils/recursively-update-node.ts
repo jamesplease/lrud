@@ -7,7 +7,7 @@ export default function recursivelyUpdateChildren(
 ): NodeMap {
   let newNodes: NodeMap = {};
 
-  children.forEach(childId => {
+  children.forEach((childId) => {
     const childNode = nodes[childId];
 
     if (!childNode) {
