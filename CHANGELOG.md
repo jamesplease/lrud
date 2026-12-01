@@ -1,8 +1,19 @@
 # Changelog
 
-### Unreleased
+### v1.1.0 (2026/12/1)
+
+**New Features**
 
 - React 19 is now accepted as a peer dependency.
+
+**Bug Fixes**
+
+- The published TypeScript types now work with `@types/react` 19, which removed the global `JSX` namespace that the
+  previous types relied on. `FocusRoot` and `FocusNode` now declare a return type of `React.ReactElement`.
+
+**Other**
+
+- Test files are no longer included in the published package.
 
 ### v1.0.0 (2024/9/12)
 
