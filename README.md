@@ -44,7 +44,7 @@ This library has the following peer dependencies:
   - [useLeafFocusedNode()](#useleaffocusednode)
   - [useActiveNode()](#useactivenode)
   - [useSetFocus()](#usesetfocus)
-  - [useNodeEvents()](#usenodeevents-focusid-events-)
+  - [useFocusEvents()](#usefocusevents-focusid-events-)
   - [useFocusHierarchy()](#usefocushierarchy)
   - [useProcessKey()](#useprocesskey)
   - [useFocusStoreDangerously()](#usefocusstoredangerously)
@@ -263,19 +263,19 @@ export default function MyComponent() {
 }
 ```
 
-### `useNodeEvents( focusId, events )`
+### `useFocusEvents( focusId, events )`
 
 A [Hook](https://reactjs.org/docs/hooks-intro.html) that allows you to tap into a focus nodes' focus lifecycle events. Use this hook when
 you need to respond to the focus lifecycle for a node that is not in your current component.
 
 ```js
-import { useNodeEvents } from '@please/lrud';
+import { useFocusEvents } from '@please/lrud';
 
 export default function MyComponent() {
-  useNodeEvents('nav', {
+  useFocusEvents('nav', {
     focus(navNode) {
       console.log('The nav node is focused', navNode);
-    }
+    },
 
     blur(navNode) {
       console.log('The nav node is no longer focused', navNode);
